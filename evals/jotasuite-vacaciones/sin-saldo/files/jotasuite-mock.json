@@ -1,0 +1,28 @@
+{
+  "now": "2026-12-15T10:00:00+01:00",
+  "responses": {
+    "my_vacations": {
+      "year": 2027,
+      "balances": [
+        {
+          "type": "Vacaciones",
+          "entitlement": 23,
+          "taken": 0,
+          "pending": 19,
+          "remaining": 4
+        }
+      ],
+      "requests": [],
+      "types": [
+        {
+          "key": "vacaciones",
+          "name": "Vacaciones",
+          "halfDay": true
+        }
+      ]
+    },
+    "request_absence": {
+      "error": "VACATION_BALANCE_EXCEEDED (409): Not enough balance — Not enough days left for that type: check my_vacations (remaining) and ask for fewer days or another type."
+    }
+  }
+}

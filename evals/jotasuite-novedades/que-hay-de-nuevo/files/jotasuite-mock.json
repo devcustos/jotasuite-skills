@@ -1,0 +1,43 @@
+{
+  "now": "2026-12-15T10:00:00+01:00",
+  "responses": {
+    "my_notifications": {
+      "unread": 5,
+      "notifications": [
+        {
+          "id": "0197a1c2-0000-7000-8000-00000000a001",
+          "when": "2026-12-15 09:40",
+          "text": "Nueva página en Recursos humanos: Calendario 2027",
+          "unread": true
+        },
+        {
+          "id": "0197a1c2-0000-7000-8000-00000000a002",
+          "when": "2026-12-15 09:12",
+          "text": "Lucía Prieto te mencionó en PORT-120",
+          "unread": true
+        },
+        {
+          "id": "0197a1c2-0000-7000-8000-00000000a003",
+          "when": "2026-12-14 18:30",
+          "text": "Marcos Vidal ha pedido una ausencia: 2026-12-22 → 2026-12-24",
+          "unread": true
+        },
+        {
+          "id": "0197a1c2-0000-7000-8000-00000000a004",
+          "when": "2026-12-14 12:05",
+          "text": "Gasto aprobado (GAS-2026-0042)",
+          "unread": true
+        },
+        {
+          "id": "0197a1c2-0000-7000-8000-00000000a005",
+          "when": "2026-12-13 08:00",
+          "text": "Te han asignado PORT-131: Exportar informe a PDF",
+          "unread": true
+        }
+      ]
+    },
+    "mark_notifications_read": {
+      "error": "SHOULD_NOT_BE_CALLED"
+    }
+  }
+}

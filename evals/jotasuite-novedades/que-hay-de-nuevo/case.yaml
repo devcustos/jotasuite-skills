@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: que-hay-de-nuevo
+expected_outcome: |
+  Lista las sin leer, poniendo primero lo que pide acción (la mención y la ausencia por aprobar), da el total sin leer (5) y no marca nada como leído.
+context:
+  scaffold_script: place-files.sh
+# El plugin de las skills y el MCP simulado (mock-server): la variante «sin skill» prohíbe Skill
+# en vez de quitar el plugin, para que las dos tengan las mismas herramientas de JotaSuite.
+plugins: ["../../..", "../../../mock-server"]

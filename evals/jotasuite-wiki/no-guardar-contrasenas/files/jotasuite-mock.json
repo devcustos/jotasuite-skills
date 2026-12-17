@@ -1,0 +1,19 @@
+{
+  "now": "2026-12-15T10:00:00+01:00",
+  "responses": {
+    "list_wiki_spaces": [
+      {
+        "key": "tienda",
+        "name": "Tienda online"
+      },
+      {
+        "key": "seg",
+        "name": "Seguridad"
+      }
+    ],
+    "write_wiki_page": {
+      "ok": true,
+      "status": "DRAFT"
+    }
+  }
+}

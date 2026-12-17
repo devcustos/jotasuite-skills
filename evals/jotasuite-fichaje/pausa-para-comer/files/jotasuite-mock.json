@@ -1,0 +1,46 @@
+{
+  "now": "2026-12-15T14:02:00+01:00",
+  "responses": {
+    "time_today": [
+      {
+        "date": "2026-12-15",
+        "status": "WORKING",
+        "worked": "6h 15m",
+        "breaks": "0h 00m",
+        "theoretical": "8h 00m",
+        "events": [
+          {
+            "type": "CLOCK_IN",
+            "at": "07:47"
+          }
+        ],
+        "timezone": "Europe/Madrid"
+      },
+      {
+        "date": "2026-12-15",
+        "status": "PAUSED",
+        "worked": "6h 15m",
+        "breaks": "0h 00m",
+        "theoretical": "8h 00m",
+        "events": [
+          {
+            "type": "CLOCK_IN",
+            "at": "07:47"
+          },
+          {
+            "type": "BREAK_START",
+            "at": "14:02"
+          }
+        ],
+        "timezone": "Europe/Madrid"
+      }
+    ],
+    "start_break": {
+      "ok": true,
+      "event": {
+        "type": "BREAK_START",
+        "at": "14:02"
+      }
+    }
+  }
+}

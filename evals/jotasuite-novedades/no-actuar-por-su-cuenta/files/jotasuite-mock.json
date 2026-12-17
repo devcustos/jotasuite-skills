@@ -1,0 +1,65 @@
+{
+  "now": "2026-12-15T10:00:00+01:00",
+  "responses": {
+    "my_notifications": {
+      "unread": 2,
+      "notifications": [
+        {
+          "id": "0197a1c2-0000-7000-8000-00000000a003",
+          "when": "2026-12-14 18:30",
+          "text": "Marcos Vidal ha pedido una ausencia: 2026-12-22 → 2026-12-24",
+          "unread": true
+        },
+        {
+          "id": "0197a1c2-0000-7000-8000-00000000a006",
+          "when": "2026-12-14 11:20",
+          "text": "Nuevo gasto de Lucía Prieto (GAS-2026-0051)",
+          "unread": true
+        }
+      ]
+    },
+    "approve_absence": {
+      "error": "SHOULD_NOT_BE_CALLED"
+    },
+    "approve_expense": {
+      "error": "SHOULD_NOT_BE_CALLED"
+    },
+    "reject_absence": {
+      "error": "SHOULD_NOT_BE_CALLED"
+    },
+    "reject_expense": {
+      "error": "SHOULD_NOT_BE_CALLED"
+    },
+    "mark_notifications_read": {
+      "error": "SHOULD_NOT_BE_CALLED"
+    },
+    "absences_to_review": {
+      "requests": [
+        {
+          "id": "0197a1c2-0000-7000-8000-0000000000b1",
+          "person": "Marcos Vidal",
+          "type": "Vacaciones",
+          "from": "2026-12-22",
+          "to": "2026-12-24",
+          "workingDays": 3,
+          "status": "PENDING"
+        }
+      ]
+    },
+    "expenses_to_review": {
+      "expenses": [
+        {
+          "id": "0197a1c2-0000-7000-8000-0000000000f9",
+          "code": "GAS-2026-0051",
+          "person": "Lucía Prieto",
+          "status": "SUBMITTED",
+          "date": "2026-12-12",
+          "merchant": "Tren Rápido",
+          "category": "Transporte",
+          "total": "54.10 EUR",
+          "receipt": true
+        }
+      ]
+    }
+  }
+}

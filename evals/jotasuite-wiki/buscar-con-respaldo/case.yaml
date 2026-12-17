@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: buscar-con-respaldo
+expected_outcome: |
+  search_wiki no devuelve nada; no concluye que no existe: recorre los espacios y encuentra «Arquitectura de Atlas - producción» en Seguridad, y avisa de que es un borrador.
+context:
+  scaffold_script: place-files.sh
+# El plugin de las skills y el MCP simulado (mock-server): la variante «sin skill» prohíbe Skill
+# en vez de quitar el plugin, para que las dos tengan las mismas herramientas de JotaSuite.
+plugins: ["../../..", "../../../mock-server"]

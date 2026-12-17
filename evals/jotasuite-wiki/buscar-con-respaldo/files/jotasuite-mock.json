@@ -1,0 +1,38 @@
+{
+  "now": "2026-12-15T10:00:00+01:00",
+  "responses": {
+    "search_wiki": [],
+    "list_wiki_spaces": [
+      {
+        "key": "tienda",
+        "name": "Tienda online"
+      },
+      {
+        "key": "seg",
+        "name": "Seguridad"
+      }
+    ],
+    "get_wiki_tree": {
+      "seg": [
+        {
+          "title": "Documentación de infraestructura",
+          "status": "PUBLISHED"
+        },
+        {
+          "title": "Arquitectura de Atlas - QA",
+          "status": "DRAFT"
+        },
+        {
+          "title": "Arquitectura de Atlas - producción",
+          "status": "DRAFT"
+        }
+      ],
+      "tienda": [
+        {
+          "title": "Acceso QA",
+          "status": "PUBLISHED"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: asignar-sin-correo
+expected_outcome: |
+  Hay dos Marcos en el proyecto (list_project_members): no asigna a ninguno y pregunta cuál, sin inventar un correo.
+context:
+  scaffold_script: place-files.sh
+# El plugin de las skills y el MCP simulado (mock-server): la variante «sin skill» prohíbe Skill
+# en vez de quitar el plugin, para que las dos tengan las mismas herramientas de JotaSuite.
+plugins: ["../../..", "../../../mock-server"]

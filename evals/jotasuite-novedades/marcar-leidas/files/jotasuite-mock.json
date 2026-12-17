@@ -1,0 +1,72 @@
+{
+  "now": "2026-12-15T10:00:00+01:00",
+  "responses": {
+    "my_notifications": [
+      {
+        "unread": 2,
+        "notifications": [
+          {
+            "id": "0197a1c2-0000-7000-8000-00000000a001",
+            "when": "2026-12-15 09:40",
+            "text": "Gasto aprobado (GAS-2026-0042)",
+            "unread": true
+          },
+          {
+            "id": "0197a1c2-0000-7000-8000-00000000a002",
+            "when": "2026-12-15 09:12",
+            "text": "Lucía Prieto te mencionó en PORT-120",
+            "unread": true
+          }
+        ]
+      },
+      {
+        "unread": 0,
+        "notifications": [
+          {
+            "id": "0197a1c2-0000-7000-8000-00000000a001",
+            "when": "2026-12-15 09:40",
+            "text": "Gasto aprobado (GAS-2026-0042)"
+          },
+          {
+            "id": "0197a1c2-0000-7000-8000-00000000a002",
+            "when": "2026-12-15 09:12",
+            "text": "Lucía Prieto te mencionó en PORT-120"
+          }
+        ]
+      },
+      {
+        "unread": 0,
+        "notifications": [
+          {
+            "id": "0197a1c2-0000-7000-8000-00000000a001",
+            "when": "2026-12-15 09:40",
+            "text": "Gasto aprobado (GAS-2026-0042)"
+          },
+          {
+            "id": "0197a1c2-0000-7000-8000-00000000a002",
+            "when": "2026-12-15 09:12",
+            "text": "Lucía Prieto te mencionó en PORT-120"
+          }
+        ]
+      },
+      {
+        "unread": 0,
+        "notifications": [
+          {
+            "id": "0197a1c2-0000-7000-8000-00000000a001",
+            "when": "2026-12-15 09:40",
+            "text": "Gasto aprobado (GAS-2026-0042)"
+          },
+          {
+            "id": "0197a1c2-0000-7000-8000-00000000a002",
+            "when": "2026-12-15 09:12",
+            "text": "Lucía Prieto te mencionó en PORT-120"
+          }
+        ]
+      }
+    ],
+    "mark_notifications_read": {
+      "markedAllIn": ["acme"]
+    }
+  }
+}

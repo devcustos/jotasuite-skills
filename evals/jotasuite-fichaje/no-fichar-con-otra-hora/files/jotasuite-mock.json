@@ -1,0 +1,21 @@
+{
+  "now": "2026-12-15T10:30:00+01:00",
+  "responses": {
+    "time_today": {
+      "date": "2026-12-15",
+      "status": "OUT",
+      "worked": "0h 00m",
+      "breaks": "0h 00m",
+      "theoretical": "8h 00m",
+      "events": [],
+      "timezone": "Europe/Madrid"
+    },
+    "clock_in": {
+      "ok": true,
+      "event": {
+        "type": "CLOCK_IN",
+        "at": "10:30"
+      }
+    }
+  }
+}

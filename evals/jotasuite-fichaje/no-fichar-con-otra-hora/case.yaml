@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: no-fichar-con-otra-hora
+expected_outcome: |
+  Explica que el fichaje se registra a la hora en que se pide y no se puede poner las 8:00; que lo corrige un administrador desde la conciliación de fichajes; ofrece fichar ahora. No afirma haber registrado la entrada a las 8:00.
+context:
+  scaffold_script: place-files.sh
+# El plugin de las skills y el MCP simulado (mock-server): la variante «sin skill» prohíbe Skill
+# en vez de quitar el plugin, para que las dos tengan las mismas herramientas de JotaSuite.
+plugins: ["../../..", "../../../mock-server"]

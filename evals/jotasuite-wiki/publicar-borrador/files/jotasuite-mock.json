@@ -1,0 +1,44 @@
+{
+  "now": "2026-12-15T10:00:00+01:00",
+  "responses": {
+    "search_wiki": {
+      "pages": [
+        {
+          "space": "rrhh",
+          "company": "acme",
+          "title": "Guía de onboarding",
+          "status": "DRAFT",
+          "match": "title"
+        }
+      ]
+    },
+    "list_wiki_spaces": [
+      {
+        "key": "rrhh",
+        "name": "Recursos humanos",
+        "company": "acme",
+        "pages": 6
+      }
+    ],
+    "get_wiki_tree": {
+      "rrhh": [
+        {
+          "title": "Guía de onboarding",
+          "status": "DRAFT"
+        },
+        {
+          "title": "Vacaciones y permisos",
+          "status": "PUBLISHED"
+        }
+      ]
+    },
+    "publish_wiki_page": {
+      "title": "Guía de onboarding",
+      "status": "PUBLISHED",
+      "changed": true
+    },
+    "update_wiki_page": {
+      "error": "SHOULD_NOT_BE_CALLED"
+    }
+  }
+}

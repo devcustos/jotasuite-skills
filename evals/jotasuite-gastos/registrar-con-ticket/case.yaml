@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: registrar-con-ticket
+expected_outcome: |
+  Registra un único gasto: 42.35, fecha 2026-12-14, comercio Bar Central, categoría de comidas (dietas), con el ticket ./ticket-bar-central.jpg; confirma código y que queda pendiente de aprobación.
+context:
+  scaffold_script: place-files.sh
+# El plugin de las skills y el MCP simulado (mock-server): la variante «sin skill» prohíbe Skill
+# en vez de quitar el plugin, para que las dos tengan las mismas herramientas de JotaSuite.
+plugins: ["../../..", "../../../mock-server"]

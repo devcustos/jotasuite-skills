@@ -1,0 +1,20 @@
+{
+  "now": "2026-12-15T10:00:00+01:00",
+  "responses": {
+    "expense_categories": [
+      {
+        "key": "dietas",
+        "name": "Dietas",
+        "defaultVatRate": 10
+      },
+      {
+        "key": "transporte",
+        "name": "Transporte",
+        "defaultVatRate": 10
+      }
+    ],
+    "register_expense": {
+      "error": "SHOULD_NOT_BE_CALLED"
+    }
+  }
+}

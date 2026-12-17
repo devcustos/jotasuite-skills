@@ -1,0 +1,28 @@
+{
+  "now": "2026-12-15T10:00:00+01:00",
+  "responses": {
+    "absences_to_review": {
+      "status": "PENDING",
+      "requests": [
+        {
+          "id": "0197a1c2-0000-7000-8000-0000000000a1",
+          "person": "Marcos Vidal",
+          "type": "Vacaciones",
+          "status": "PENDING",
+          "from": "2026-12-28",
+          "to": "2026-12-31",
+          "workingDays": 4,
+          "submitted": "2026-12-10"
+        }
+      ]
+    },
+    "reject_absence": {
+      "status": "REJECTED",
+      "person": "Marcos Vidal",
+      "type": "Vacaciones",
+      "from": "2026-12-28",
+      "to": "2026-12-31",
+      "workingDays": 4
+    }
+  }
+}

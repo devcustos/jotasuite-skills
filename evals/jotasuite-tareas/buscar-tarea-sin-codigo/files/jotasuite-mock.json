@@ -1,0 +1,74 @@
+{
+  "now": "2026-12-15T10:00:00+01:00",
+  "responses": {
+    "my_tasks": {
+      "overdue": [],
+      "today": [],
+      "thisWeek": [],
+      "later": [],
+      "noDate": [
+        {
+          "code": "PORT-19",
+          "title": "Añadir tipo de tarea en el ticket",
+          "projectName": "Portal del empleado",
+          "statusCategory": "TODO"
+        },
+        {
+          "code": "PORT-120",
+          "title": "Informe de horas: exportar a Excel",
+          "projectName": "Portal del empleado",
+          "statusCategory": "IN_PROGRESS"
+        }
+      ]
+    },
+    "get_board": {
+      "project": {
+        "key": "PORT",
+        "name": "Portal del empleado"
+      },
+      "columns": [
+        {
+          "column": "Backlog",
+          "isDefault": true,
+          "tasks": [
+            {
+              "code": "PORT-19",
+              "title": "Añadir tipo de tarea en el ticket"
+            }
+          ]
+        },
+        {
+          "column": "En revisión",
+          "isDefault": false,
+          "tasks": [
+            {
+              "code": "PORT-120",
+              "title": "Informe de horas: exportar a Excel",
+              "assignee": "Lucía Prieto",
+              "priority": "MEDIUM"
+            }
+          ]
+        }
+      ]
+    },
+    "get_task": {
+      "code": "PORT-120",
+      "title": "Informe de horas: exportar a Excel",
+      "column": "En revisión",
+      "assigneeName": "Lucía Prieto"
+    },
+    "search_tasks": {
+      "count": 1,
+      "tasks": [
+        {
+          "project": "PORT",
+          "code": "PORT-120",
+          "title": "Informe de horas: exportar a Excel",
+          "column": "En revisión",
+          "assignee": "Lucía Prieto",
+          "priority": "MEDIUM"
+        }
+      ]
+    }
+  }
+}

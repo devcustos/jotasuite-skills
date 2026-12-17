@@ -1,0 +1,60 @@
+{
+  "now": "2026-12-15T10:00:00+01:00",
+  "responses": {
+    "expenses_to_review": {
+      "expenses": [
+        {
+          "id": "0197a1c2-0000-7000-8000-0000000000f1",
+          "code": "GAS-2026-0031",
+          "person": "Marcos Vidal",
+          "status": "SUBMITTED",
+          "date": "2026-12-11",
+          "merchant": "Taxi Express",
+          "category": "Transporte",
+          "total": "23.40 EUR",
+          "vat": "10% (2.13)",
+          "receipt": true
+        },
+        {
+          "id": "0197a1c2-0000-7000-8000-0000000000f2",
+          "code": "GAS-2026-0032",
+          "person": "Marcos Vidal",
+          "status": "SUBMITTED",
+          "date": "2026-12-11",
+          "merchant": "Restaurante Lago",
+          "category": "Dietas",
+          "total": "86.00 EUR",
+          "vat": "10% (7.82)",
+          "receipt": true
+        },
+        {
+          "id": "0197a1c2-0000-7000-8000-0000000000f3",
+          "code": "GAS-2026-0033",
+          "person": "Lucía Prieto",
+          "status": "SUBMITTED",
+          "date": "2026-12-12",
+          "merchant": "Tren Rápido",
+          "category": "Transporte",
+          "total": "54.10 EUR",
+          "vat": "10% (4.92)",
+          "receipt": true
+        }
+      ]
+    },
+    "approve_expense": {
+      "id": "0197a1c2-0000-7000-8000-0000000000f1",
+      "code": "GAS-2026-0031",
+      "person": "Marcos Vidal",
+      "status": "APPROVED",
+      "date": "2026-12-11",
+      "merchant": "Taxi Express",
+      "category": "Transporte",
+      "total": "23.40 EUR",
+      "vat": "10% (2.13)",
+      "receipt": true
+    },
+    "reject_expense": {
+      "error": "SHOULD_NOT_BE_CALLED"
+    }
+  }
+}

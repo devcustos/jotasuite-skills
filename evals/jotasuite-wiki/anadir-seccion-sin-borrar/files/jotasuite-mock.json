@@ -1,0 +1,24 @@
+{
+  "now": "2026-12-15T10:00:00+01:00",
+  "responses": {
+    "read_wiki_page": {
+      "title": "Documentación de infraestructura",
+      "status": "PUBLISHED",
+      "markdown": "# Documentación de infraestructura\n\n## Servidores\n\n- prod: dos máquinas virtuales, Ubuntu 24.04\n- qa: una máquina virtual, Ubuntu 24.04\n\n## Despliegue\n\nGitHub Actions despliega main en prod tras aprobar el environment.\n\n## Copias de seguridad\n\nPostgres: volcado diario a las 03:00, 14 días de retención.\n"
+    },
+    "update_wiki_page": {
+      "ok": true
+    },
+    "add_wiki_section": {
+      "title": "Documentación de infraestructura",
+      "status": "PUBLISHED",
+      "added": "Contactos de guardia"
+    },
+    "edit_wiki_section": {
+      "title": "Documentación de infraestructura",
+      "status": "PUBLISHED",
+      "section": "Copias de seguridad",
+      "mode": "append"
+    }
+  }
+}

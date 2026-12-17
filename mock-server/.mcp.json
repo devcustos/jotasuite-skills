@@ -1,0 +1,6 @@
+{
+  "jotasuite": {
+    "command": "npx",
+    "args": ["-y", "https://jotasuite.com/downloads/jotasuite-mcp-0.11.0.tgz", "--mock"]
+  }
+}

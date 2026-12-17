@@ -1,0 +1,73 @@
+{
+  "now": "2026-12-15T10:00:00+01:00",
+  "responses": {
+    "time_month": {
+      "month": "2026-11",
+      "from": "2026-11-01",
+      "to": "2026-11-30",
+      "days": [
+        {
+          "date": "2026-11-02",
+          "status": "COMPLETO",
+          "clockIn": "08:02",
+          "clockOut": "16:40",
+          "worked": "8h 05m",
+          "theoretical": "8h 00m",
+          "balance": "0h 05m"
+        },
+        {
+          "date": "2026-11-03",
+          "status": "COMPLETO",
+          "clockIn": "07:55",
+          "clockOut": "16:30",
+          "worked": "8h 00m",
+          "theoretical": "8h 00m",
+          "balance": "0h 00m"
+        },
+        {
+          "date": "2026-11-04",
+          "status": "INCIDENCIA",
+          "incident": "no clock-out",
+          "clockIn": "08:10",
+          "clockOut": null,
+          "worked": "0h 00m",
+          "theoretical": "8h 00m",
+          "balance": "-8h 00m"
+        },
+        {
+          "date": "2026-11-09",
+          "status": "FESTIVO",
+          "holiday": "Fiesta local"
+        },
+        {
+          "date": "2026-11-19",
+          "status": "INCIDENCIA",
+          "incident": "no clock-in at all",
+          "clockIn": null,
+          "clockOut": null,
+          "worked": "0h 00m",
+          "theoretical": "8h 00m",
+          "balance": "-8h 00m"
+        },
+        {
+          "date": "2026-11-27",
+          "status": "JORNADA_INTENSIVA",
+          "clockIn": "08:00",
+          "clockOut": "14:05",
+          "worked": "6h 05m",
+          "theoretical": "6h 00m",
+          "balance": "0h 05m"
+        }
+      ],
+      "totals": {
+        "worked": "142h 10m",
+        "theoretical": "158h 00m",
+        "balance": "-15h 50m",
+        "countedUpTo": "2026-11-30"
+      },
+      "incidents": ["2026-11-04", "2026-11-19"],
+      "workdaysClocked": 19,
+      "timezone": "Europe/Madrid"
+    }
+  }
+}

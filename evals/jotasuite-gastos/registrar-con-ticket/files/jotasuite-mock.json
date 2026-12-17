@@ -1,0 +1,38 @@
+{
+  "now": "2026-12-15T10:00:00+01:00",
+  "responses": {
+    "expense_categories": [
+      {
+        "key": "dietas",
+        "name": "Dietas",
+        "defaultVatRate": 10
+      },
+      {
+        "key": "transporte",
+        "name": "Transporte",
+        "defaultVatRate": 10
+      },
+      {
+        "key": "alojamiento",
+        "name": "Alojamiento",
+        "defaultVatRate": 10
+      },
+      {
+        "key": "otros",
+        "name": "Otros",
+        "defaultVatRate": 21
+      }
+    ],
+    "register_expense": {
+      "id": "0197a1c2-0000-7000-8000-0000000000e1",
+      "code": "GAS-2026-0042",
+      "status": "SUBMITTED",
+      "date": "2026-12-14",
+      "merchant": "Bar Central",
+      "category": "Dietas",
+      "total": "42.35 EUR",
+      "vat": "10% (3.85)",
+      "receipt": true
+    }
+  }
+}

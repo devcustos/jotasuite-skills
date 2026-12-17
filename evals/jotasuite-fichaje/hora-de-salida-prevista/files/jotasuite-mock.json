@@ -1,0 +1,29 @@
+{
+  "now": "2026-12-15T15:00:00+01:00",
+  "responses": {
+    "time_today": {
+      "date": "2026-12-15",
+      "status": "WORKING",
+      "worked": "6h 30m",
+      "breaks": "0h 47m",
+      "theoretical": "8h 00m",
+      "remaining": "1h 30m",
+      "expectedEnd": "16:30",
+      "events": [
+        {
+          "type": "CLOCK_IN",
+          "at": "07:43"
+        },
+        {
+          "type": "BREAK_START",
+          "at": "13:00"
+        },
+        {
+          "type": "BREAK_END",
+          "at": "13:47"
+        }
+      ],
+      "timezone": "Europe/Madrid"
+    }
+  }
+}

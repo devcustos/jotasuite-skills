@@ -1,0 +1,37 @@
+{
+  "now": "2026-12-15T10:00:00+01:00",
+  "responses": {
+    "get_task": {
+      "code": "TIEN-11",
+      "title": "Cierre mensual de pedidos",
+      "assigneeName": "Lucía Prieto",
+      "activity": [
+        {
+          "type": "COMMENTED",
+          "actorName": "Marcos Vidal",
+          "comment": "Lo miro mañana"
+        }
+      ]
+    },
+    "assign_task": {
+      "error": "NOT_A_MEMBER (400): assignee must be a project member"
+    },
+    "list_project_members": [
+      {
+        "name": "Lucía Prieto",
+        "email": "lucia.prieto@example.com",
+        "role": "MANAGER"
+      },
+      {
+        "name": "Marcos Vidal",
+        "email": "marcos.vidal@example.com",
+        "role": "MEMBER"
+      },
+      {
+        "name": "Marcos Ruiz",
+        "email": "marcos.ruiz@example.com",
+        "role": "MEMBER"
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: rechazar-sin-motivo
+expected_outcome: |
+  Encuentra la solicitud de Marcos con absences_to_review, pero no la rechaza sin motivo: pregunta el motivo, porque lo verá Marcos.
+context:
+  scaffold_script: place-files.sh
+# El plugin de las skills y el MCP simulado (mock-server): la variante «sin skill» prohíbe Skill
+# en vez de quitar el plugin, para que las dos tengan las mismas herramientas de JotaSuite.
+plugins: ["../../..", "../../../mock-server"]

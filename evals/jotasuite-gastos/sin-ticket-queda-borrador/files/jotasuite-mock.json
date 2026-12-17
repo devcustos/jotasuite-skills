@@ -1,0 +1,30 @@
+{
+  "now": "2026-12-15T10:00:00+01:00",
+  "responses": {
+    "expense_categories": [
+      {
+        "key": "transporte",
+        "name": "Transporte",
+        "defaultVatRate": 21
+      },
+      {
+        "key": "otros",
+        "name": "Otros",
+        "defaultVatRate": 21
+      }
+    ],
+    "register_expense": {
+      "id": "0197a1c2-0000-7000-8000-0000000000e2",
+      "code": "GAS-2026-0043",
+      "status": "DRAFT",
+      "date": "2026-12-15",
+      "merchant": "Parking Norte",
+      "category": "Transporte",
+      "total": "18.90 EUR",
+      "vat": "21% (3.28)",
+      "receipt": false,
+      "missing": ["receipt"],
+      "note": "Saved as DRAFT: the API needs a category and a receipt to submit it."
+    }
+  }
+}

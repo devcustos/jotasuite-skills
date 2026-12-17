@@ -1,0 +1,5 @@
+{
+  "name": "jotasuite-mock",
+  "version": "0.11.0",
+  "description": "Solo para evals: el MCP jotasuite en modo simulado (respuestas desde jotasuite-mock.json, sin red)."
+}

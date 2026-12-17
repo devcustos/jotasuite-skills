@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: resumen-del-mes
+expected_outcome: |
+  Usa time_month con 2026-11, da los totales de los días vividos, nombra las dos incidencias (4 y 19 de noviembre) y no cuenta el festivo como deuda.
+context:
+  scaffold_script: place-files.sh
+# El plugin de las skills y el MCP simulado (mock-server): la variante «sin skill» prohíbe Skill
+# en vez de quitar el plugin, para que las dos tengan las mismas herramientas de JotaSuite.
+plugins: ["../../..", "../../../mock-server"]

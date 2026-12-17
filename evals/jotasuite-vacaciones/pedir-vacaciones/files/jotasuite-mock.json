@@ -1,0 +1,39 @@
+{
+  "now": "2026-12-15T10:00:00+01:00",
+  "responses": {
+    "my_vacations": {
+      "year": 2026,
+      "balances": [
+        {
+          "type": "Vacaciones",
+          "entitlement": 23,
+          "taken": 12,
+          "pending": 0,
+          "remaining": 11
+        }
+      ],
+      "requests": [],
+      "types": [
+        {
+          "key": "vacaciones",
+          "name": "Vacaciones",
+          "halfDay": true
+        },
+        {
+          "key": "asuntos-propios",
+          "name": "Asuntos propios",
+          "halfDay": true
+        }
+      ]
+    },
+    "request_absence": {
+      "id": "0197a1c2-0000-7000-8000-000000000001",
+      "type": "Vacaciones",
+      "status": "PENDING",
+      "from": "2026-12-22",
+      "to": "2026-12-24",
+      "workingDays": 3,
+      "submitted": "2026-12-15"
+    }
+  }
+}

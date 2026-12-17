@@ -1,0 +1,42 @@
+{
+  "now": "2026-12-15T10:00:00+01:00",
+  "responses": {
+    "list_subtasks": {
+      "code": "PORT-120",
+      "subtasks": [
+        {
+          "n": 1,
+          "title": "Maquetar el botón de exportar",
+          "done": true
+        },
+        {
+          "n": 2,
+          "title": "Escribir los tests del informe",
+          "done": false
+        },
+        {
+          "n": 3,
+          "title": "Revisar los textos",
+          "done": false
+        }
+      ]
+    },
+    "update_task": {
+      "code": "PORT-120",
+      "title": "Informe de horas: exportar a Excel",
+      "column": "En revisión",
+      "assignee": "Lucía Prieto",
+      "priority": "URGENT",
+      "due": "2026-12-18",
+      "changed": ["priority", "dueDate"]
+    },
+    "complete_subtask": {
+      "code": "PORT-120",
+      "subtask": "Escribir los tests del informe",
+      "done": true
+    },
+    "move_task": {
+      "error": "SHOULD_NOT_BE_CALLED"
+    }
+  }
+}

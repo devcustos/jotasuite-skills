@@ -1,0 +1,21 @@
+{
+  "now": "2026-12-15T10:00:00+01:00",
+  "responses": {
+    "list_project_members": [
+      {
+        "name": "Lucía Prieto",
+        "email": "lucia.prieto@example.com",
+        "role": "MANAGER"
+      },
+      {
+        "name": "Marcos Vidal",
+        "email": "marcos.vidal@example.com",
+        "role": "MEMBER"
+      }
+    ],
+    "assign_task": {
+      "code": "TIEN-11",
+      "assignee": "Lucía Prieto"
+    }
+  }
+}

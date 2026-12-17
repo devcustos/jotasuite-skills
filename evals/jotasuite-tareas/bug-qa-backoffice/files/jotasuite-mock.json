@@ -1,0 +1,52 @@
+{
+  "now": "2026-12-15T11:40:00+01:00",
+  "responses": {
+    "get_board": {
+      "project": {
+        "key": "TIEN",
+        "name": "Tienda online"
+      },
+      "columns": [
+        {
+          "column": "Backlog",
+          "isDefault": true,
+          "tasks": []
+        },
+        {
+          "column": "Por probar",
+          "isDefault": false,
+          "tasks": []
+        },
+        {
+          "column": "En pruebas",
+          "isDefault": false,
+          "tasks": []
+        },
+        {
+          "column": "Bug encontrado",
+          "isDefault": false,
+          "tasks": []
+        },
+        {
+          "column": "Bloqueado",
+          "isDefault": false,
+          "tasks": []
+        },
+        {
+          "column": "Hecho",
+          "isDefault": false,
+          "tasks": []
+        }
+      ]
+    },
+    "create_task": {
+      "code": "TIEN-40",
+      "title": "(echo of title)",
+      "column": "Bug encontrado"
+    },
+    "move_task": {
+      "code": "TIEN-40",
+      "column": "Bug encontrado"
+    }
+  }
+}

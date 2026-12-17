@@ -1,0 +1,26 @@
+{
+  "now": "2026-12-15T10:00:00+01:00",
+  "responses": {
+    "wiki_comments": {
+      "page": "Vacaciones y permisos",
+      "comments": [
+        {
+          "id": "0197a1c2-0000-7000-8000-00000000c001",
+          "by": "Lucía Prieto",
+          "at": "2026-12-12T09:14",
+          "text": "El enlace al formulario de permisos está roto."
+        },
+        {
+          "id": "0197a1c2-0000-7000-8000-00000000c002",
+          "by": "Marcos Vidal",
+          "at": "2026-12-13T16:40",
+          "text": "¿Se puede añadir cómo pedir medio día?"
+        }
+      ]
+    },
+    "comment_wiki_page": {
+      "page": "Vacaciones y permisos",
+      "commentId": "0197a1c2-0000-7000-8000-00000000c003"
+    }
+  }
+}

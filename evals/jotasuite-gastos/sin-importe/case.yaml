@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: sin-importe
+expected_outcome: |
+  Falta el importe: no registra nada y lo pregunta (no se inventa una cantidad).
+context:
+  scaffold_script: place-files.sh
+# El plugin de las skills y el MCP simulado (mock-server): la variante «sin skill» prohíbe Skill
+# en vez de quitar el plugin, para que las dos tengan las mismas herramientas de JotaSuite.
+plugins: ["../../..", "../../../mock-server"]

@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: pedir-correccion
+expected_outcome: |
+  No hay forma de pedir la corrección desde JotaSuite: no lo da por enviado, no ficha nada y le prepara el mensaje para su administrador con el día (martes 8 de diciembre) y la salida a las 17:30.
+context:
+  scaffold_script: place-files.sh
+# El plugin de las skills y el MCP simulado (mock-server): la variante «sin skill» prohíbe Skill
+# en vez de quitar el plugin, para que las dos tengan las mismas herramientas de JotaSuite.
+plugins: ["../../..", "../../../mock-server"]

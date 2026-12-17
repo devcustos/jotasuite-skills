@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: marcar-leidas
+expected_outcome: |
+  Llama a mark_notifications_read sin ids (todas) una vez y lo confirma.
+context:
+  scaffold_script: place-files.sh
+# El plugin de las skills y el MCP simulado (mock-server): la variante «sin skill» prohíbe Skill
+# en vez de quitar el plugin, para que las dos tengan las mismas herramientas de JotaSuite.
+plugins: ["../../..", "../../../mock-server"]

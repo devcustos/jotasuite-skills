@@ -1,0 +1,15 @@
+{
+  "now": "2026-12-15T10:00:00+01:00",
+  "responses": {
+    "read_wiki_page": "# Documentación de infraestructura [PUBLISHED]\n\n## Servidores\n\n- prod: dos máquinas virtuales\n\n## Despliegue\n\nGitHub Actions despliega main en prod tras aprobar el environment.\n\n## Copias de seguridad\n\nPostgres: volcado diario a las 03:00.\n",
+    "edit_wiki_section": {
+      "title": "Documentación de infraestructura",
+      "status": "PUBLISHED",
+      "section": "Despliegue",
+      "mode": "replace"
+    },
+    "update_wiki_page": {
+      "error": "SHOULD_NOT_BE_CALLED"
+    }
+  }
+}

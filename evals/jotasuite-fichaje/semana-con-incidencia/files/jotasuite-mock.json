@@ -1,0 +1,61 @@
+{
+  "now": "2026-12-17T12:00:00+01:00",
+  "responses": {
+    "time_week": {
+      "from": "2026-12-14",
+      "to": "2026-12-20",
+      "days": [
+        {
+          "date": "2026-12-14",
+          "status": "COMPLETO",
+          "clockIn": "07:47",
+          "clockOut": "18:12",
+          "worked": "8h 03m",
+          "theoretical": "8h 00m",
+          "balance": "+0h 03m"
+        },
+        {
+          "date": "2026-12-15",
+          "status": "COMPLETO",
+          "clockIn": "08:01",
+          "clockOut": "17:05",
+          "worked": "8h 00m",
+          "theoretical": "8h 00m",
+          "balance": "+0h 00m"
+        },
+        {
+          "date": "2026-12-16",
+          "status": "INCIDENCIA",
+          "clockIn": "08:10",
+          "clockOut": null,
+          "worked": "4h 50m",
+          "theoretical": "8h 00m",
+          "balance": "-3h 10m",
+          "incident": "no clock-out"
+        },
+        {
+          "date": "2026-12-17",
+          "status": "EN_CURSO",
+          "clockIn": "08:00",
+          "clockOut": null,
+          "worked": "3h 30m",
+          "theoretical": "8h 00m",
+          "balance": "-4h 30m"
+        },
+        {
+          "date": "2026-12-18",
+          "status": "FUTURO",
+          "theoretical": "6h 00m"
+        }
+      ],
+      "totals": {
+        "worked": "20h 53m",
+        "theoretical": "24h 00m",
+        "balance": "-3h 07m",
+        "countedUpTo": "2026-12-16"
+      },
+      "incidents": ["2026-12-16"],
+      "timezone": "Europe/Madrid"
+    }
+  }
+}

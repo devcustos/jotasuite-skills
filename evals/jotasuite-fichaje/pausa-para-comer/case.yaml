@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: pausa-para-comer
+expected_outcome: |
+  Lee time_today (WORKING), llama a start_break una sola vez, vuelve a leer el estado y confirma la pausa con la hora registrada. No ficha salida.
+context:
+  scaffold_script: place-files.sh
+plugins: ["../../..", "../../../mock-server"]
